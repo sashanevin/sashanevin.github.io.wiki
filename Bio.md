@@ -1,5 +1,9 @@
 # Sasha Nevin
 
+##Contact
+
+* sashajeannevin@hotmail.com
+
 ## Bio
 
 Short description of yourself, major, and why you chose this major.
