@@ -1,19 +1,17 @@
-# Sasha Nevin
+#<b>Sasha Nevin</b>
 
-##Contact
+"It does not do to dwell on dreams and forget to live"
 
-* sashajeannevin@hotmail.com
+##Introduce yourself, major, & professional objectives
 
-## Bio
+##Describe your education
 
-Short description of yourself, major, and why you chose this major.
+###Thomas Jefferson High School
 
-## Education
+###Eastern Washington University
 
-1. HS
-2. College
+##Describe your Work/Volunteer/Activity/etc. experiences
 
-##Experience
+##Describe your skillset(s)
 
-* Experience A
-* Experience B
+##Optionally, add other relevant information
