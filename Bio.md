@@ -38,6 +38,17 @@ assistants only).
 
 -Complete staff evaluations.
 
-##Describe your skillset(s)
+##Skillsets
+-HTML & CSS
 
-##Optionally, add other relevant information
+-Adobe Illustrator
+
+-Adobe InDesign
+
+-Adobe Photoshop
+
+-Microsoft Excel
+
+-Microsoft PowerPoint
+
+-Microsoft Word
