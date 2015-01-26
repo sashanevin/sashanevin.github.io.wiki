@@ -41,6 +41,10 @@ assistants only).
 ###Proflections Metal Polishing
 
 ####Photographer & Facebook Maintenance | Summer 2012-2014
+-Take photos of the many pics of metal coming in and out of the job site
+
+-Post these photo to Facebook, allowing other to see our work and helping potential customers become aware of our skillsets
+
 
 ##Skillsets
 -HTML & CSS
