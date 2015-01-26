@@ -20,7 +20,7 @@ Graduating with 3.3 GPA, and a Business Administration minor.
 Acquiring advanced knowledge of design and advertising concepts.
 
 ##Describe your Work/Volunteer/Activity/etc.
-####Events & Marketing Lead | Supervisor | EWU Fitness Center
+####Events & Marketing Supervisor | EWU Fitness Center | October 2013-June 2015
 Provide overall supervision of facility (both patron and staff) and attend to day-to-day staff and facility operations of the Fitness Center, while motivating staff to reach their potential and achieve goals.
 
 -Ensure employees are representing the URC in a professional manner and fulfilling their employment expectations.
@@ -37,6 +37,10 @@ Provide overall supervision of facility (both patron and staff) and attend to da
 assistants only).
 
 -Complete staff evaluations.
+
+###Proflections Metal Polishing
+
+####Photographer & Facebook Maintenance | Summer 2012-2014
 
 ##Skillsets
 -HTML & CSS
