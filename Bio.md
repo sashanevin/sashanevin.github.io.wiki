@@ -8,17 +8,35 @@ I am currently an undergraduate student at Eastern Washington University, studyi
 
 ##Professional Objectives
 
-
-
-I have taken lots of different classes from typography to Figure Drawing, and I have enjoyed all of them, but nothing has interested me as much as the Web Design class I am taking now does. I am not that far into the class, but the design and organizational aspects of html and css are my style and draw me in. I finally know what direction I want to go in the design world, Web Design
+Because of my well rounded level of expertise in the design world, I have learned a lot and want to eventually work in house. I would like to work for a particular company who specializes in advertising with benefits and the consistency of the same logo, slogan, mission, and people. Also, possibly help rebrand the company, depending on the dated or modern logo associated with the company. Also, I am interested in the little amount of Web Design experience that I have had in this class, and look forward to looking into Web Design more.
 
 ##Describe your education
 
-###Thomas Jefferson High School
-
 ###Eastern Washington University
 
-##Describe your Work/Volunteer/Activity/etc. experiences
+####Bachelor of Arts | Visual Communication Design | Graduating  06/2015
+Graduating with 3.3 GPA, and a Business Administration minor.
+
+Acquiring advanced knowledge of design and advertising concepts.
+
+##Describe your Work/Volunteer/Activity/etc.
+####Events & Marketing Lead | Supervisor | EWU Fitness Center
+Provide overall supervision of facility (both patron and staff) and attend to day-to-day staff and facility operations of the Fitness Center, while motivating staff to reach their potential and achieve goals.
+
+-Ensure employees are representing the URC in a professional manner and fulfilling their employment expectations.
+
+-Ensure all policies and procedures of the facility are being followed and enforced (by patrons and staff).
+
+-Keep all staff on task during their shift.
+
+-Deal with any conflict situation (staff or patron) that may arise.
+
+-Communicate regularly with Fitness Center Director about staff and patron interactions.
+
+-Award grades to students enrolled in PHED 150/152 at the end of the quarter (graduate
+assistants only).
+
+-Complete staff evaluations.
 
 ##Describe your skillset(s)
 
