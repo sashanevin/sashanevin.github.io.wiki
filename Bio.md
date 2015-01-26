@@ -1,6 +1,6 @@
 #<b>Sasha Nevin</b>
 
-"It does not do to dwell on dreams and forget to live"
+>"It does not do to dwell on dreams and forget to live"
 
 ##Introduce yourself and your Major
 
